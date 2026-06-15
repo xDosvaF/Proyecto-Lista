@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.main-div{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    align-content:center;
+    width: min-content auto;
+    border-radius: 15px;
+    padding: 16px;
+}
+
+.input-container{
+    display: flex;
+    justify-content: center;
+    margin: 8px auto;
+    gap: 15px;
+}
+
+#input-item{
+    border-radius: 12px;
+    height: 35px;
+    width: 200px;
+    padding: 8px;
+}
+
+#button-item{
+    border-radius: 12px;
+    height: 35px;
+    width: 125px;
+}
+
+#list-item{
+    list-style-type: none;
+    min-width: 100%;
+}
+
+li{
+    display: flex;
+    border-radius: 12px;
+    justify-content: space-between;
+    background: black;
+    font-weight: bold;
+    color: white;
+    padding: 8px;
+    margin: 8px auto;
+}
+
+.btnRemove{
+    border-radius: 20px;
+    background-color: crimson;
+    width: 20px;
+    height: 20px;
+}
